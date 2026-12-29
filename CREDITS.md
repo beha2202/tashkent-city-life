@@ -43,6 +43,7 @@
 | Фактуры дома героя, Poly Haven: beige_wall_001, white_plaster_02, brick_wall_003, clay_roof_tiles_02, patterned_paving, oak_veneer_01, black_walnut_veneer_01, laminate_floor_02, marble_01, wood_floor_deck, long_white_tiles | скачаны 28.12.2026, уменьшены | CC0 | `public/home` |
 | Фигуры Сардора и 18 героев сюжета: тело, лица, кожа, волосы, одежда и обувь из MakeHuman (makehumancommunity.org). Авторы вещей: makehuman_system, culturalibre, RehmanPolanski, MargaretToigo, namuhekam | скачаны 28.12.2026, собраны `tools/heroes`, лица и ткани изменены, значки закрашены | CC0 (отметка у каждой вещи в наборах) | `public/heroes` |
 | MPFB (MakeHuman для Blender) | дополнение, 28.12.2026 | GPL | Только для работы, в игру не входит. Модели, которые он делает, CC0 |
+| Голоса заданий-занятий (плов, варрак, пенальти, куры, код, мотор, танец), ElevenLabs (голоса из их библиотеки, тексты наши), русский и узбекский | записаны 29.12.2026, модель eleven_v4, тариф Creator (платный) | условия ElevenLabs, перечитать перед выпуском | `public/voice`, `tools/voice/zanyatiya.cjs` |
 | Голоса кассиров, продавцов и реплики Сардора про Лолу, ElevenLabs (голоса из их библиотеки, тексты наши), русский и узбекский | записаны 28.12.2026, тариф Creator (платный) | условия ElevenLabs, перечитать перед выпуском | `public/voice`, `tools/voice/kassa.cjs` |
 | Blender | 5.2.6 | GPL | Только для работы, в игру не входит. Сами модели, сделанные в нём, наши |
 | Vite | 8.4 | MIT | Только для разработки |
